@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Farmmon World Online - Zero Cost Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <section id="boot" class="screen">
+      <div class="brand">
+        <div class="crest">🐔</div>
+        <h1>FARMMON WORLD ONLINE</h1>
+        <p>Zero Cost Edition</p>
+      </div>
+      <input id="nameInput" maxlength="14" placeholder="Farmer name" />
+      <button id="guestBtn">Play as Guest</button>
+      <button id="googleBtn" class="secondary">Google Login</button>
+      <p class="small">Free online farm monster RPG. Works on iPhone, WeChat browser, Netlify and GitHub Pages.</p>
+    </section>
+
+    <section id="game" class="screen hidden">
+      <header>
+        <div>
+          <strong id="playerName">Farmer</strong>
+          <span id="cloudState">Offline-ready</span>
+        </div>
+        <div class="res">
+          🪙 <span id="gold">100</span>
+          🥚 <span id="eggs">0</span>
+          🌾 <span id="wheat">3</span>
+          💎 <span id="gems">0</span>
+        </div>
+      </header>
+
+      <main>
+        <div id="world">
+          <canvas id="map" width="960" height="600"></canvas>
+          <div id="playersLayer"></div>
+        </div>
+
+        <aside id="panel">
+          <nav>
+            <button data-tab="farm">Farm</button>
+            <button data-tab="pets">Pets</button>
+            <button data-tab="battle">Battle</button>
+            <button data-tab="social">Social</button>
+            <button data-tab="love">Love</button>
+          </nav>
+
+          <div id="tabContent"></div>
+        </aside>
+      </main>
+
+      <footer>
+        <button id="saveBtn">☁ Save</button>
+        <button id="soundBtn">🔊 Sound</button>
+        <button id="shareBtn">🔗 Share</button>
+      </footer>
+    </section>
+  </div>
+
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "ember_chick",
+    "name": "Ember Chick",
+    "type": "Fire/Beast",
+    "rarity": "Rare",
+    "skills": [
+      "Peck",
+      "Ember Burst",
+      "Flame Dash"
+    ]
+  },
+  {
+    "id": "storm_chick",
+    "name": "Storm Chick",
+    "type": "Electric/Beast",
+    "rarity": "Rare",
+    "skills": [
+      "Static Peck",
+      "Thunder Step",
+      "Spark Storm"
+    ]
+  },
+  {
+    "id": "frost_chick",
+    "name": "Frost Chick",
+    "type": "Ice/Beast",
+    "rarity": "Rare",
+    "skills": [
+      "Ice Peck",
+      "Snow Flurry",
+      "Freeze Egg"
+    ]
+  },
+  {
+    "id": "brown_chick",
+    "name": "Brown Chick",
+    "type": "Beast",
+    "rarity": "Common",
+    "skills": [
+      "Peck",
+      "Quick Dash"
+    ]
+  },
+  {
+    "id": "golden_rooster",
+    "name": "Golden Rooster",
+    "type": "Light/Beast",
+    "rarity": "Epic",
+    "skills": [
+      "Holy Peck",
+      "Golden Shield",
+      "Sunburst"
+    ]
+  },
+  {
+    "id": "seed_slime",
+    "name": "Seed Slime",
+    "type": "Nature",
+    "rarity": "Common",
+    "skills": [
+      "Tackle",
+      "Vine Snap"
+    ]
+  },
+  {
+    "id": "foxlet",
+    "name": "Foxlet",
+    "type": "Fire/Beast",
+    "rarity": "Common",
+    "skills": [
+      "Bite",
+      "Ember Burst"
+    ]
+  },
+  {
+    "id": "moon_rabbit",
+    "name": "Moon Rabbit",
+    "type": "Spirit/Light",
+    "rarity": "Epic",
+    "skills": [
+      "Moon Beam",
+      "Dream Step"
+    ]
+  },
+  {
+    "id": "storm_owl",
+    "name": "Storm Owl",
+    "type": "Electric/Wind",
+    "rarity": "Rare",
+    "skills": [
+      "Wing Slash",
+      "Spark Storm"
+    ]
+  },
+  {
+    "id": "iron_bull",
+    "name": "Iron Bull",
+    "type": "Metal/Beast",
+    "rarity": "Epic",
+    "skills": [
+      "Horn Charge",
+      "Iron Guard"
+    ]
+  },
+  {
+    "id": "bubble_frog",
+    "name": "Bubble Frog",
+    "type": "Water",
+    "rarity": "Common",
+    "skills": [
+      "Water Bubble",
+      "Jump Kick"
+    ]
+  },
+  {
+    "id": "lava_pup",
+    "name": "Lava Pup",
+    "type": "Fire/Earth",
+    "rarity": "Rare",
+    "skills": [
+      "Flame Dash",
+      "Lava Bite"
+    ]
+  },
+  {
+    "id": "frost_hare",
+    "name": "Frost Hare",
+    "type": "Ice",
+    "rarity": "Common",
+    "skills": [
+      "Ice Peck",
+      "Quick Dash"
+    ]
+  },
+  {
+    "id": "crystal_rhino",
+    "name": "Crystal Rhino",
+    "type": "Earth/Light",
+    "rarity": "Epic",
+    "skills": [
+      "Crystal Charge",
+      "Holy Peck"
+    ]
+  },
+  {
+    "id": "shadow_crow",
+    "name": "Shadow Crow",
+    "type": "Dark/Wind",
+    "rarity": "Rare",
+    "skills": [
+      "Night Slash",
+      "Wing Slash"
+    ]
+  },
+  {
+    "id": "ducklet",
+    "name": "Ducklet",
+    "type": "Water/Beast",
+    "rarity": "Common",
+    "skills": [
+      "Splash Peck",
+      "Bubble"
+    ]
+  },
+  {
+    "id": "woollet",
+    "name": "Woollet",
+    "type": "Nature/Beast",
+    "rarity": "Common",
+    "skills": [
+      "Soft Ram",
+      "Wool Guard"
+    ]
+  },
+  {
+    "id": "mud_piglet",
+    "name": "Mud Piglet",
+    "type": "Earth/Beast",
+    "rarity": "Common",
+    "skills": [
+      "Mud Toss",
+      "Tackle"
+    ]
+  },
+  {
+    "id": "mystic_fox",
+    "name": "Mystic Fox",
+    "type": "Spirit/Fire",
+    "rarity": "Epic",
+    "skills": [
+      "Spirit Flame",
+      "Mirage"
+    ]
+  },
+  {
+    "id": "tree_sprite",
+    "name": "Tree Sprite",
+    "type": "Nature/Spirit",
+    "rarity": "Rare",
+    "skills": [
+      "Leaf Heal",
+      "Root Bind"
+    ]
+  },
+  {
+    "id": "spark_mouse",
+    "name": "Spark Mouse",
+    "type": "Electric",
+    "rarity": "Common",
+    "skills": [
+      "Tiny Zap",
+      "Quick Dash"
+    ]
+  },
+  {
+    "id": "sky_drake",
+    "name": "Sky Drake",
+    "type": "Wind/Dragon",
+    "rarity": "Epic",
+    "skills": [
+      "Dragon Gust",
+      "Dive"
+    ]
+  },
+  {
+    "id": "ghost_chick",
+    "name": "Ghost Chick",
+    "type": "Spirit/Beast",
+    "rarity": "Rare",
+    "skills": [
+      "Haunt Peck",
+      "Fade"
+    ]
+  },
+  {
+    "id": "pearl_fish",
+    "name": "Pearl Fish",
+    "type": "Water/Light",
+    "rarity": "Rare",
+    "skills": [
+      "Pearl Beam",
+      "Bubble"
+    ]
+  },
+  {
+    "id": "stone_tortoise",
+    "name": "Stone Tortoise",
+    "type": "Earth",
+    "rarity": "Common",
+    "skills": [
+      "Stone Shell",
+      "Slam"
+    ]
+  },
+  {
+    "id": "solar_scorpion",
+    "name": "Solar Scorpion",
+    "type": "Light/Poison",
+    "rarity": "Epic",
+    "skills": [
+      "Solar Sting",
+      "Venom"
+    ]
+  },
+  {
+    "id": "baby_drake",
+    "name": "Baby Drake",
+    "type": "Dragon",
+    "rarity": "Rare",
+    "skills": [
+      "Dragon Nibble",
+      "Roar"
+    ]
+  },
+  {
+    "id": "phoenix_king",
+    "name": "Phoenix King",
+    "type": "Fire/Light",
+    "rarity": "Legendary",
+    "skills": [
+      "Phoenix Inferno",
+      "Solar Rebirth"
+    ]
+  },
+  {
+    "id": "time_chicken",
+    "name": "Time Chicken",
+    "type": "Spirit/Light",
+    "rarity": "Mythic",
+    "skills": [
+      "Time Peck",
+      "Chrono Break"
+    ]
+  },
+  {
+    "id": "world_egg_titan",
+    "name": "World Egg Titan",
+    "type": "Earth/Spirit",
+    "rarity": "Mythic",
+    "skills": [
+      "World Shell",
+      "Genesis Pulse"
+    ]
+  }
+]
